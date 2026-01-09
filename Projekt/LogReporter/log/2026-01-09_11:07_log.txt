@@ -1,0 +1,57 @@
+
+SSH Logins
+----------
+empty
+
+Sudo Usage
+----------
+date    time      working_directory                                     user    command
+------  --------  ----------------------------------------------------  ------  -----------------------------------------------------------------
+jan 08  09:00:44  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py
+jan 08  09:23:49  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py
+jan 08  09:24:51  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py --help
+jan 08  09:25:01  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py --uid
+jan 08  09:25:05  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py --suid
+jan 08  09:33:26  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py --v
+jan 08  10:09:01  /home/daniel                                          root    /home/daniel/kod/fs/as20/Applied-Script/projekt/projektuppgift.py
+jan 08  11:54:09  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py --help
+jan 08  12:45:50  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py
+jan 08  14:08:47  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py
+jan 08  14:09:32  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py
+jan 08  14:10:07  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py
+jan 08  14:10:33  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py
+jan 08  14:11:45  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py
+jan 08  14:13:01  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py
+jan 08  14:13:49  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py
+jan 08  14:17:42  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py
+jan 08  14:27:01  /home/daniel/kod/fs/as20/Applied-Script/projekt/logs  root    /usr/bin/ss -tulpen
+jan 09  08:09:56  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py
+jan 09  08:58:46  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py
+jan 09  09:04:03  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py --help
+jan 09  09:04:21  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py --quick
+jan 09  09:04:39  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py --quick
+jan 09  09:04:44  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py
+jan 09  09:04:58  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py -h
+jan 09  09:05:07  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py -h v
+jan 09  09:05:15  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py -v
+jan 09  09:05:31  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py --no-network
+jan 09  09:05:50  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py --suid
+jan 09  09:22:06  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py
+jan 09  09:23:36  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py
+jan 09  09:52:20  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py -suid
+jan 09  09:52:29  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py --suid
+jan 09  10:18:31  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py --help
+jan 09  10:18:45  /home/daniel/kod/fs/as20/Applied-Script/projekt       root    ./projektuppgift.py --suid
+
+Login Data
+----------
+date    time      session          session_id
+------  --------  ---------------  ------------
+jan 08  10:20:38  Removed session  2
+jan 08  10:20:39  Removed session  3
+jan 08  10:21:21  Removed session  c1
+jan 08  10:21:31  Removed session  1
+
+Su Data
+----------
+empty
